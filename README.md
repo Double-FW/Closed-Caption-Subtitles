@@ -11,6 +11,34 @@ The documents here are designed to support accessibility, editorial quality, tec
 - `LICENSE` — repository licence terms
 - `README.md` — an entry point for understanding the project and using it in workflows
 
+## Find captioning rules and production checks
+
+This is a navigation view of the [canonical guidelines](Closed_Caption_Subtitle_Guidelines.md), not a second rule set. Use the linked sections for the full wording, individual CCS identifiers, normative strength, exceptions, audience and delivery-profile qualifications. The evidence routes below point to the guideline's existing QA layers; they do not describe tests implemented in this repository or establish that a caption track passes.
+
+| Rule group (original identifiers) | What to find | Evidence route |
+| --- | --- | --- |
+| [CCS 001–006](Closed_Caption_Subtitle_Guidelines.md#4-editorial-accuracy-and-fidelity) | Complete, faithful access to meaningful audio, including names and relevant on-screen text | Human review against final picture and audio |
+| [CCS 007–010](Closed_Caption_Subtitle_Guidelines.md#5-caption-structure-and-line-breaks) | Linguistic units, line count, rendered width and authored breaks | Editorial review and rendered playback |
+| [CCS 011–015](Closed_Caption_Subtitle_Guidelines.md#6-timing-and-synchronisation) | Reading profile, speech sync, cuts, gaps and interruption | Timed playback and profile-specific metrics |
+| [CCS 016–018](Closed_Caption_Subtitle_Guidelines.md#7-speaker-identification) | Recognisable speakers without colour alone; speaker metadata | Editorial review and rendered playback |
+| [CCS 019–023](Closed_Caption_Subtitle_Guidelines.md#8-sound-effects-music-and-speech-characteristics) | Meaningful sounds, music, relevant lyrics, speech characteristics and uncertainty | Human review against final soundtrack |
+| [CCS 024–027](Closed_Caption_Subtitle_Guidelines.md#9-visual-presentation-and-positioning) | Readable defaults, contrast, scalable sizing and unobstructed picture information | Device and viewport testing |
+| [CCS 028–030](Closed_Caption_Subtitle_Guidelines.md#10-live-closed-caption-subtitles) | Live preparation, accuracy and latency, and review of recordings | Live monitoring and separate prerecorded review |
+| [CCS 031–033](Closed_Caption_Subtitle_Guidelines.md#12-technical-formats-and-delivery) | Delivery profile, preservation of semantics and technical data, syntax and rendering | File validation and end-to-end comparison |
+
+The numbered rules are not the entire guidance. Also consult:
+
+| Production question | Source section |
+| --- | --- |
+| Who prepares, reviews and delivers the track? | [Roles and workflow](Closed_Caption_Subtitle_Guidelines.md#3-roles-and-workflow) |
+| Which audience-specific profile applies? | [Children and other audience contexts](Closed_Caption_Subtitle_Guidelines.md#11-children-and-other-audience-contexts) |
+| Can a viewer find, activate and configure captions? | [Accessible media player requirements](Closed_Caption_Subtitle_Guidelines.md#13-accessible-media-player-requirements) |
+| What evidence is needed for acceptance? | [QA layers and minimum acceptance criteria](Closed_Caption_Subtitle_Guidelines.md#14-quality-assurance-and-acceptance-tests) |
+| What can AI assist with, and what needs human review? | [AI-assisted production governance](Closed_Caption_Subtitle_Guidelines.md#15-ai-assisted-production-governance) |
+| What happens when a requirement cannot be met or an asset changes? | [Exceptions and change control](Closed_Caption_Subtitle_Guidelines.md#16-exceptions-and-change-control) |
+
+For handoffs, use the [production workflow and handoff map](Production_Workflow_and_Handoff_Map.md). For AI-assisted retrieval, use the [RAG and activity prompts](Closed-Caption-Subtitles-RAGs-and-Prompts/README.md) and [agent guidance](AGENTS.md). The RAG reference is an earlier pinned source snapshot; resolve current rule wording against the canonical guideline. Retrieve that wording rather than treating this index or the snapshot as a new authority. A syntactically valid file, an accuracy score or an AI-generated review is not proof of audience access, compliance or human approval.
+
 ## Purpose
 
 The repository defines how to create and maintain CCS that are:
